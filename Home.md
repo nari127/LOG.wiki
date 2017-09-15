@@ -1,13 +1,10 @@
 # Logging
 
 * 스크린 tracking : screen_view
-`https://firebase.google.com/docs/analytics/screenviews
-  NSString *screenName = self.title;
-  NSString *screenClass = [self.classForCoder description];
-
-  // [START set_current_screen]
-  [FIRAnalytics setScreenName:screenName screenClass:screenClass];
-  // [END set_current_screen]
+https://firebase.google.com/docs/analytics/screenviews
+`
+NSString *screenName = self.title;
+NSString *screenClass = [self.classForCoder description];
 [FIRAnalytics setScreenName:screenName screenClass:screenClass];
 `
 
