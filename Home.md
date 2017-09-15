@@ -10,12 +10,13 @@ https://firebase.google.com/docs/analytics/screenviews
 
 
 * 로그인
-`[FIRAnalytics logEventWithName:@“SNS_signin”
-                    parameters:@{
-                                   @"google(facebook|twitter)”
-}];
+    [FIRAnalytics logEventWithName:@“SNS_signin”
+         parameters:@{
+                    @"google(facebook|twitter)”
+    }];
 
-case AuthEmail:
+
+    case AuthEmail:
       {
         action = [UIAlertAction actionWithTitle:@"Email"
                                           style:UIAlertActionStyleDefault
@@ -86,4 +87,3 @@ case AuthEmail:
           // [END setup_gid_uidelegate]
         }];
       }
-`
