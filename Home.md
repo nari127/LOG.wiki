@@ -11,6 +11,7 @@ https://firebase.google.com/docs/analytics/screenviews
 
 *  로그인
 
+
     [FIRAnalytics logEventWithName:@“SNS_signin”
          parameters:@{
                     @"google(facebook|twitter)”
