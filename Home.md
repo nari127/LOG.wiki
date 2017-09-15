@@ -9,7 +9,7 @@ https://firebase.google.com/docs/analytics/screenviews
     [FIRAnalytics setScreenName:screenName screenClass:screenClass];
 
 
-# 로그인
+*  로그인
 
     [FIRAnalytics logEventWithName:@“SNS_signin”
          parameters:@{
