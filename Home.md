@@ -1,8 +1,7 @@
 # Logging
 
 * 스크린 tracking : screen_view
-`fdsfdsfsd`
-```https://firebase.google.com/docs/analytics/screenviews
+`https://firebase.google.com/docs/analytics/screenviews
   NSString *screenName = self.title;
   NSString *screenClass = [self.classForCoder description];
 
